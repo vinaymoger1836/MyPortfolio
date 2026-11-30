@@ -19,8 +19,9 @@ const titleSize: Record<Variant, string> = {
 };
 
 /**
- * A project's 16:10 cover: the real image, or (until P5) a typographic cover
- * of title, stack and an accent stroke on the surface colour. Shared by the
+ * A project's 16:10 cover: the image from content (made by docs/cover-capture),
+ * or, for a project without one, a typographic cover of title, stack and an
+ * accent stroke on the surface colour. Shared by the
  * cards and the case-study hero so the View Transition morph lines up;
  * `data-vt-cover` is the hook the navigation script names on the card.
  * Hook-free, so client components can render it too.
