@@ -6,7 +6,7 @@ The personal portfolio of **Vinayakumar Moger**, a software developer in Bengalu
 
 I'm open to **full-time roles** (Full Stack, Backend in Python, or GenAI Engineer) and **freelance projects**. Reach me at vinaymoger1836@gmail.com or through the contact form on the site.
 
-> **Status:** Phase 4. Every home-page section renders from the content files in `src/content/`, with scroll reveals, hover effects and smooth scrolling (all off or reduced to fades under reduced motion). Each project has a prerendered case study at `/projects/<slug>`, with a gallery lightbox, a cover morph from the card (View Transitions) and its own share image. The contact form sends through Web3Forms (or opens a prefilled email when no key is set), and the site has a sitemap, robots.txt, JSON-LD, share images, Vercel Web Analytics and Speed Insights, and axe + Lighthouse CI checks.
+> **Status:** Phase 5 (launch content). Every home-page section renders from the content files in `src/content/`, with scroll reveals, hover effects and smooth scrolling (all off or reduced to fades under reduced motion). Each project has a prerendered case study at `/projects/<slug>`, with a gallery lightbox, a cover morph from the card (View Transitions) and its own share image. The contact form sends through Web3Forms (or opens a prefilled email when no key is set), and the site has a sitemap, robots.txt, JSON-LD, share images, Vercel Web Analytics and Speed Insights, and axe + Lighthouse CI checks. Every project has a 16:10 cover image in `public/images/projects/<slug>/cover.jpg`; changing a project from `coming-soon` to a live URL is a one-line edit in `src/content/projects.ts`.
 
 ---
 
