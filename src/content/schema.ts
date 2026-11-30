@@ -182,8 +182,16 @@ export const projectSchema = z.object({
   role: text,
   team: text.optional(),
   duration: text.optional(),
-  /** Optional until P5; cards fall back to a typographic CSS cover. */
+  /** 16:10 cover image; without one, cards fall back to a typographic CSS cover. */
   cover: imageSchema.optional(),
+  /**
+   * Architecture sketch for the generated cover (docs/cover-capture): each inner
+   * array is one left-to-right chain of boxes; a nested array is a fan-out stack.
+   * Not rendered by the site itself.
+   */
+  diagram: z
+    .array(z.array(z.union([text, z.array(text).min(2)])).min(1))
+    .optional(),
   gallery: z.array(imageSchema).optional(),
   links: z.object({
     /** 'coming-soon' renders a muted chip, never a dead link. */
@@ -194,7 +202,7 @@ export const projectSchema = z.object({
   problem: text.optional(),
   approach: z.array(text),
   architecture: imageSchema.optional(),
-  /** Plain-text architecture description until the diagram exists. */
+  /** Plain-text architecture description, shown under the diagram. */
   architectureNote: text.optional(),
   features: z.array(text),
   outcomes: z.array(z.object({ label: text, value: text })),
