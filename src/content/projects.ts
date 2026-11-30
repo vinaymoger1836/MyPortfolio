@@ -1,8 +1,9 @@
 import { defineContent, projectsSchema } from "./schema";
 
 // Source: docs/content.md §5. Featured order: Automiq, Lumina, AskDB, URLGen.
-// Grid order: Map.io, Imagify, TaskFlow. Covers arrive in P5. Gallery images
-// (P3) are real screenshots of the live apps, from docs/gallery-capture.mjs.
+// Grid order: Map.io, Imagify, TaskFlow. Covers (P5) come from docs/cover-capture:
+// framed screenshots for live apps, a sketch of `diagram` for the rest. Gallery
+// images (P3) are real screenshots of the live apps, from docs/gallery-capture.mjs.
 export const projects = defineContent(
   projectsSchema,
   [
@@ -29,6 +30,14 @@ export const projects = defineContent(
         "Playwright",
       ],
       role: "Solo: design, backend, frontend, ops",
+      cover: {
+        src: "/images/projects/automiq/cover.jpg",
+        alt: "Automiq cover: the project title and stack with an architecture sketch, from the React Flow editor through FastAPI to Temporal and a bounded LangGraph agent.",
+      },
+      diagram: [
+        ["React Flow editor", "FastAPI", "Temporal"],
+        ["Temporal worker", "LangGraph agent", "Allowlisted tools"],
+      ],
       links: { repo: "https://github.com/vinaymoger1836/Automiq" },
       problem:
         "Automation tools either lose the run when a step crashes, or let AI agents act without limits. Teams need workflows that survive restarts, stay auditable, and keep a human in the loop for risky steps.",
@@ -80,6 +89,14 @@ export const projects = defineContent(
         "AWS EC2",
       ],
       role: "Solo",
+      cover: {
+        src: "/images/projects/lumina/cover.jpg",
+        alt: "Lumina cover: a screenshot of the Q&A view with a cited answer and its sources, framed with the project title and stack.",
+      },
+      diagram: [
+        ["Hugging Face Spaces UI", "FastAPI on AWS EC2", ["Qdrant Cloud", "Groq", "Tavily"]],
+        ["n8n on the same EC2", ["Drive auto-ingest", "Gmail digest"]],
+      ],
       links: {
         live: "https://huggingface.co/spaces/vinnu18/lumina",
         repo: "https://github.com/vinaymoger1836/Lumina",
@@ -99,6 +116,10 @@ export const projects = defineContent(
         "LangGraph agent mode that routes between document search, web search and summarization.",
         "n8n automations: auto-ingest PDFs dropped into a Google Drive folder, and a daily Gmail digest.",
       ],
+      architecture: {
+        src: "/images/projects/lumina/architecture.png",
+        alt: "Lumina architecture diagram: the Hugging Face Spaces UI calls FastAPI on AWS EC2, which uses Qdrant Cloud, Groq and Tavily; n8n on the same EC2 runs Drive auto-ingest and a Gmail digest.",
+      },
       architectureNote:
         "UI on Hugging Face Spaces → FastAPI on AWS EC2 → Qdrant Cloud + Groq + Tavily; n8n runs on the same EC2 via Docker Compose.",
       features: [
@@ -143,6 +164,11 @@ export const projects = defineContent(
         "Docker",
       ],
       role: "Solo",
+      cover: {
+        src: "/images/projects/askdb/cover.jpg",
+        alt: "AskDB cover: a screenshot of the start screen with the data-source sidebar and sample questions, framed with the project title and stack.",
+      },
+      diagram: [["Question", "LLM → SQL", "sqlglot validation", "Read-only SQLite"]],
       links: {
         live: "https://huggingface.co/spaces/vinnu18/AskDB",
         repo: "https://github.com/vinaymoger1836/AskDB",
@@ -203,6 +229,14 @@ export const projects = defineContent(
         "pnpm workspaces",
       ],
       role: "Solo",
+      cover: {
+        src: "/images/projects/urlgen/cover.jpg",
+        alt: "URLGen cover: the project title and stack with an architecture sketch of redirects from Workers KV backed by DynamoDB, and clicks buffered in Redis before ClickHouse.",
+      },
+      diagram: [
+        ["Workers KV (edge)", "DynamoDB"],
+        ["Click", "Redis buffer", "ClickHouse"],
+      ],
       links: {
         live: "coming-soon",
         repo: "https://github.com/vinaymoger1836/URLgen",
@@ -250,6 +284,11 @@ export const projects = defineContent(
         "Vercel",
       ],
       role: "Solo",
+      cover: {
+        src: "/images/projects/map-io/cover.jpg",
+        alt: "Map.io cover: a screenshot of the map app, framed with the project title and stack.",
+      },
+      diagram: [["GeoJSON layers", "MapLibre GL", ["Situation Map", "War Games", "WarSim"]]],
       links: {
         live: "https://mapio-xi.vercel.app/",
         repo: "https://github.com/vinaymoger1836/Map.io",
@@ -304,6 +343,14 @@ export const projects = defineContent(
         "Sharp",
       ],
       role: "Solo. An end-to-end AWS project covering compute, storage, serverless, queues, CDN, auth and CI/CD.",
+      cover: {
+        src: "/images/projects/imagify/cover.jpg",
+        alt: "Imagify cover: the project title and stack with an architecture sketch of presigned S3 uploads queued through SQS to Lambda, Rekognition and Sharp, served from CloudFront.",
+      },
+      diagram: [
+        ["Presigned S3 upload", "SQS", "Lambda"],
+        ["Lambda", "Rekognition + Sharp WebP", "CloudFront"],
+      ],
       links: {
         live: "coming-soon",
         repo: "https://github.com/vinaymoger1836/Imagify",
@@ -342,6 +389,11 @@ export const projects = defineContent(
         "Groq / Gemini / OpenRouter",
       ],
       role: "Solo",
+      cover: {
+        src: "/images/projects/taskflow/cover.jpg",
+        alt: "TaskFlow cover: the project title and stack with an architecture sketch of the AI sidebar driving task actions through CopilotKit.",
+      },
+      diagram: [["AI sidebar", "CopilotKit agent", "Task actions", "localStorage"]],
       links: {
         live: "coming-soon",
         repo: "https://github.com/vinaymoger1836/TaskFlow",
