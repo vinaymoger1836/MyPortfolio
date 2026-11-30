@@ -31,7 +31,7 @@ export const projects = defineContent(
       role: "Solo: design, backend, frontend, ops",
       links: { repo: "https://github.com/vinaymoger1836/Automiq" },
       problem:
-        "Automation tools either run steps fragilely, so a crash loses the run, or let AI agents act without limits. Teams need workflows that survive restarts, stay auditable, and keep a human in the loop for risky steps.",
+        "Automation tools either lose the run when a step crashes, or let AI agents act without limits. Teams need workflows that survive restarts, stay auditable, and keep a human in the loop for risky steps.",
       approach: [
         "Workflows are drawn in a visual graph editor (React Flow), published as immutable versions, and run on Temporal with inspectable step histories.",
         "Bounded LangGraph agent nodes: tool allowlists, iteration and budget limits, and structured outputs.",
@@ -51,7 +51,7 @@ export const projects = defineContent(
         {
           label: "Phase gates",
           value:
-            "All phase gates (workflows, durable runs, fault injection, integrations, agents + approvals, operations) pass locally against fake providers.",
+            "All pass locally against fake providers: workflows, durable runs, fault injection, integrations, agents + approvals, operations.",
         },
       ],
     },
@@ -105,7 +105,8 @@ export const projects = defineContent(
         "PDF/URL ingest with citations",
         "Knowledge-base management",
         "Agent mode",
-        "Evaluation harness (retrieval: hit rate, precision, MRR; generation: faithfulness, relevance, correctness via LLM-as-judge)",
+        "Retrieval evals: hit rate, precision, MRR",
+        "Generation evals (LLM-as-judge): faithfulness, relevance, correctness",
       ],
       outcomes: [
         { label: "Precision", value: "0.90 → 0.98" },
@@ -170,11 +171,11 @@ export const projects = defineContent(
       outcomes: [
         {
           label: "Tests",
-          value: "The pytest suite runs with a mocked LLM (no API key needed).",
+          value: "pytest suite runs on a mocked LLM; no API key needed.",
         },
         {
           label: "Deploy",
-          value: "Deployed as a Docker Space on Hugging Face.",
+          value: "Docker Space on Hugging Face",
         },
       ],
     },
@@ -210,8 +211,8 @@ export const projects = defineContent(
         "A shortener has to redirect fast everywhere in the world and record every click, without the tracking slowing the redirect or blowing past free-tier limits.",
       approach: [
         "Redirects resolve from Workers KV at the edge, with DynamoDB as the single source of truth and each tier a cache of the one below it.",
-        "Clicks are fire-and-forget into a Redis buffer, then batch-inserted into ClickHouse, which degrades badly on single-row inserts.",
-        "Random base62 slugs with DynamoDB conditional writes, giving lock-free allocation with no enumerable IDs.",
+        "Clicks go fire-and-forget into a Redis buffer, then batch-insert into ClickHouse (it degrades badly on single-row inserts).",
+        "Random base62 slugs with DynamoDB conditional writes: lock-free allocation, no enumerable IDs.",
         "Rejection sampling keeps the slug keyspace uniform, avoiding the byte % 62 bias.",
       ],
       features: [
@@ -223,7 +224,7 @@ export const projects = defineContent(
       outcomes: [
         {
           label: "Cost",
-          value: "The whole system is designed to run within free-tier limits.",
+          value: "Designed to run entirely within free-tier limits.",
         },
       ],
     },
@@ -276,7 +277,9 @@ export const projects = defineContent(
         "Three modes: Situation Map, War Games sandbox (paint countries, deploy and drag units) and WarSim.",
       ],
       features: [
-        "WarSim engine with kinematic movement, physics-based radar detection (radar cross-section, radar range equation), fog-of-war, multi-layer air defence and After-Action Reports",
+        "WarSim engine: kinematic movement and After-Action Reports",
+        "Physics-based radar detection (radar cross-section, radar range equation)",
+        "Fog-of-war and multi-layer air defence",
         "No API keys needed",
       ],
       outcomes: [],

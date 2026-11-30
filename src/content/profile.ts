@@ -18,7 +18,7 @@ export const profile = defineContent(
     bio: [
       "I'm a software developer in Bengaluru with about two years of experience building production systems for a hardware manufacturer: Odoo v17 ERP and MES modules on PostgreSQL, Python backends, event-driven AWS services, and the tools the production floor used every day.",
       "That work gave me hands-on knowledge of manufacturing operations, sales, RMA and warranty workflows, and after-sales support.",
-      "Applied GenAI is where my interest is strongest, and I keep building in it outside work. I build RAG that's measured rather than eyeballed, LLM agents with hard limits, and text-to-SQL that treats generated queries as untrusted input.",
+      "Applied GenAI is my strongest interest, and I keep building in it outside work: RAG that's measured, not eyeballed; LLM agents with hard limits; and text-to-SQL that treats generated queries as untrusted input.",
       "I like owning a problem from requirements to release, and building tools that non-technical teams can run on their own.",
     ],
     lookingFor:

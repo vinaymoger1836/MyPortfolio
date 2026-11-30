@@ -15,9 +15,9 @@ export const experience = defineContent(
         location: "Bengaluru",
         mobileBullets: 4,
         bullets: [
-          "Built a Model Context Protocol (MCP) server and a LangGraph-based agentic system connecting LLMs to customer-support workflows; released internally for testing and feedback.",
-          "Solely built an automated order-allocation engine in Odoo v17 that assigns inventory from sales, RMA and support data by priority, order type and location, cutting a 3–6 hour cross-team spreadsheet process to under 30 minutes of approval.",
-          "Built and solely owned QAConsole, a multi-threaded Python/PyQt6 app that merged three production tools into one operator interface, cutting ~18 manual commands per unit to one click over pyserial, WebSocket and MQTT; supported a production ramp from ~20 to 60–70 units/day.",
+          "Built an MCP (Model Context Protocol) server and a LangGraph agentic system that connect LLMs to customer-support workflows; released internally for testing and feedback.",
+          "Cut a 3–6 hour cross-team spreadsheet process to under 30 minutes of approval by solely building an automated Odoo v17 order-allocation engine that assigns inventory from sales, RMA and support data by priority, order type and location.",
+          "Built and solely owned QAConsole, a multi-threaded Python/PyQt6 app that merged three production tools into one operator interface: ~18 manual commands per unit became one click (pyserial, WebSocket, MQTT), supporting a production ramp from ~20 to 60–70 units/day.",
           "Delivered ~30 REST APIs across Odoo modules, integrating Shopify and an internal customer-support tool (order details, shipment tracking, RMA creation, customer lookup).",
           "Streamed test logs to an event-driven AWS backend (S3, Lambda, MySQL, API Gateway) feeding a stakeholder dashboard for per-machine failure analysis.",
           "Stabilised the production RMA module (bug and performance fixes) and automated refund, replacement and warranty status/extension handling with Odoo cron jobs.",
