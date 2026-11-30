@@ -49,6 +49,7 @@ export function ProjectCover({
           height={1000}
           sizes={sizes[variant]}
           preload={hero}
+          fetchPriority={hero ? "high" : undefined}
           className={cx("aspect-[16/10] w-full object-cover", !hero && "cover-zoom")}
         />
       ) : (
