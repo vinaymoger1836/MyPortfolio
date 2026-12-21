@@ -274,16 +274,21 @@ export const projects = defineContent(
       gallery: [
         {
           src: "/images/projects/urlgen/01.jpg",
+          alt: "URLGen's live demo page: a Shorten box, a note that links live in a private 24-hour sandbox and no IP address is stored, a showcase of three short links (/automiq, /warboard, /hotstar) with their clicks and visitors, and one sandbox link to the URLGen GitHub repo with 2 clicks.",
+          caption: "The live demo: shorten a URL, open it, and watch the click arrive.",
+        },
+        {
+          src: "/images/projects/urlgen/02.jpg",
           alt: "URLGen's analytics page for a demo short link pointing at the URLGen GitHub repo, after two test clicks: 2 clicks, 2 unique visitors (“Salted daily hash, never an IP”), top country India, a clicks-over-time chart, and country and device breakdowns.",
           caption: "Per-link analytics: test clicks show up within seconds, with no IP stored.",
         },
         {
-          src: "/images/projects/urlgen/02.jpg",
+          src: "/images/projects/urlgen/03.jpg",
           alt: "The How it works page: an introduction, four headline figures (26 ms redirect p50 at the Mumbai edge, 0 origin calls on a cache-hit redirect, 757 automated tests, $0 per month) and a three-step guide to trying the demo.",
           caption: "How it works: the demo explains itself in three steps.",
         },
         {
-          src: "/images/projects/urlgen/03.jpg",
+          src: "/images/projects/urlgen/04.jpg",
           alt: "Three request paths drawn as box-and-arrow rows: a click answered by a Cloudflare Worker from Workers KV with a 302 redirect; the click recorded fire-and-forget through the API on AWS EC2 into a Redis buffer and batch-inserted into ClickHouse; and the Next.js dashboard reading the Fastify API, DynamoDB and ClickHouse rollups.",
           caption: "Three paths: fast redirects, reliable click recording, and the dashboard.",
         },
