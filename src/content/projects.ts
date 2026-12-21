@@ -13,7 +13,7 @@ export const projects = defineContent(
       tagline:
         "Draw a workflow, publish it, and run it durably on Temporal, with bounded AI agents and human approvals.",
       year: 2026,
-      status: "in-progress",
+      status: "live",
       featured: true,
       order: 1,
       tags: ["GenAI", "Backend", "Full-stack"],
@@ -32,7 +32,7 @@ export const projects = defineContent(
       role: "Solo: design, backend, frontend, ops",
       cover: {
         src: "/images/projects/automiq/cover.jpg",
-        alt: "Automiq cover: the project title and stack with an architecture sketch, from the React Flow editor through FastAPI to Temporal and a bounded LangGraph agent.",
+        alt: "Automiq cover: a screenshot of the workflow studio with a published Incident triage workflow on the canvas, framed with the project title and stack.",
       },
       diagram: [
         ["React Flow editor", "FastAPI", "Temporal"],
@@ -42,6 +42,23 @@ export const projects = defineContent(
         live: "https://automiq.duckdns.org/",
         repo: "https://github.com/vinaymoger1836/Automiq",
       },
+      gallery: [
+        {
+          src: "/images/projects/automiq/01.jpg",
+          alt: "Automiq's workflow studio in the public demo: the Incident triage workflow just published as version 1, with seven nodes on the canvas (manual trigger, AI agent, condition, approval, Slack message and two ends) and the inspector open on the condition node.",
+          caption: "Workflow builder: draw the graph, validate it, and publish an immutable version.",
+        },
+        {
+          src: "/images/projects/automiq/02.jpg",
+          alt: "The same canvas after a run, with every node marked succeeded except the skipped false branch, and the inspector showing the AI agent's limits: no tools, at most 1 tool call, 30 seconds, a 2000-token input budget and a 300-token output budget.",
+          caption: "A bounded agent node: tool, time and token limits on every step.",
+        },
+        {
+          src: "/images/projects/automiq/03.jpg",
+          alt: "The Run & inspect panel for a run started from a manual trigger: the start, agent and condition steps succeeded, the false branch was skipped, and the approval step is awaiting approval, with the live event timeline below.",
+          caption: "A run paused durably on a human approval step.",
+        },
+      ],
       problem:
         "Automation tools either lose the run when a step crashes, or let AI agents act without limits. Teams need workflows that survive restarts, stay auditable, and keep a human in the loop for risky steps.",
       approach: [
