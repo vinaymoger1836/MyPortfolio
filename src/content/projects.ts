@@ -241,7 +241,7 @@ export const projects = defineContent(
       tagline:
         "Redirects served from Cloudflare's edge, with click analytics kept off the critical path.",
       year: 2026,
-      status: "in-progress",
+      status: "live",
       featured: true,
       order: 4,
       tags: ["Backend", "Cloud", "Full-stack"],
@@ -261,16 +261,33 @@ export const projects = defineContent(
       role: "Solo",
       cover: {
         src: "/images/projects/urlgen/cover.jpg",
-        alt: "URLGen cover: the project title and stack with an architecture sketch of redirects from Workers KV backed by DynamoDB, and clicks buffered in Redis before ClickHouse.",
+        alt: "URLGen cover: a screenshot of the analytics page for a demo short link, with click and visitor counts and a clicks-over-time chart, framed with the project title and stack.",
       },
       diagram: [
         ["Workers KV (edge)", "DynamoDB"],
         ["Click", "Redis buffer", "ClickHouse"],
       ],
       links: {
-        live: "coming-soon",
+        live: "https://urlgen-nine.vercel.app",
         repo: "https://github.com/vinaymoger1836/URLgen",
       },
+      gallery: [
+        {
+          src: "/images/projects/urlgen/01.jpg",
+          alt: "URLGen's analytics page for a demo short link pointing at the URLGen GitHub repo, after two test clicks: 2 clicks, 2 unique visitors (“Salted daily hash, never an IP”), top country India, a clicks-over-time chart, and country and device breakdowns.",
+          caption: "Per-link analytics: test clicks show up within seconds, with no IP stored.",
+        },
+        {
+          src: "/images/projects/urlgen/02.jpg",
+          alt: "The How it works page: an introduction, four headline figures (26 ms redirect p50 at the Mumbai edge, 0 origin calls on a cache-hit redirect, 757 automated tests, $0 per month) and a three-step guide to trying the demo.",
+          caption: "How it works: the demo explains itself in three steps.",
+        },
+        {
+          src: "/images/projects/urlgen/03.jpg",
+          alt: "Three request paths drawn as box-and-arrow rows: a click answered by a Cloudflare Worker from Workers KV with a 302 redirect; the click recorded fire-and-forget through the API on AWS EC2 into a Redis buffer and batch-inserted into ClickHouse; and the Next.js dashboard reading the Fastify API, DynamoDB and ClickHouse rollups.",
+          caption: "Three paths: fast redirects, reliable click recording, and the dashboard.",
+        },
+      ],
       problem:
         "A shortener has to redirect fast everywhere in the world and record every click, without the tracking slowing the redirect or blowing past free-tier limits.",
       approach: [
