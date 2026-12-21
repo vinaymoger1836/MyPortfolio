@@ -186,7 +186,7 @@ export const projects = defineContent(
       role: "Solo",
       cover: {
         src: "/images/projects/askdb/cover.jpg",
-        alt: "AskDB cover: a screenshot of the start screen with the data-source sidebar and sample questions, framed with the project title and stack.",
+        alt: "AskDB cover: a screenshot of an answered question with its results table and an auto-generated bar chart of orders per country, framed with the project title and stack.",
       },
       diagram: [["Question", "LLM → SQL", "sqlglot validation", "Read-only SQLite"]],
       links: {
@@ -198,6 +198,16 @@ export const projects = defineContent(
           src: "/images/projects/askdb/01.jpg",
           alt: "AskDB's start screen: a sidebar to upload a CSV or Excel file or use the demo e-commerce database, and five sample questions such as “Show monthly revenue in 2023”.",
           caption: "Start screen: bring your own CSV/Excel or query the demo database.",
+        },
+        {
+          src: "/images/projects/askdb/02.jpg",
+          alt: "AskDB answering “How many orders were placed per country?” with a one-line answer, a note that it was served from cache, Show SQL, an at-a-glance summary (600 orders across 7 countries, UK top with 126) and the results table.",
+          caption: "A plain-English question answered with a summary and the result rows.",
+        },
+        {
+          src: "/images/projects/askdb/03.jpg",
+          alt: "The same answer further down: CSV and Excel export buttons, the chart-type picker set to Auto, and a bar chart of order counts by country from UK (126) down to Germany (61).",
+          caption: "Auto-chart and CSV/Excel export for every result.",
         },
       ],
       problem:
