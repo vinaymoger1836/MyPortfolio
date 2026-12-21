@@ -38,7 +38,10 @@ export const projects = defineContent(
         ["React Flow editor", "FastAPI", "Temporal"],
         ["Temporal worker", "LangGraph agent", "Allowlisted tools"],
       ],
-      links: { repo: "https://github.com/vinaymoger1836/Automiq" },
+      links: {
+        live: "https://automiq.duckdns.org/",
+        repo: "https://github.com/vinaymoger1836/Automiq",
+      },
       problem:
         "Automation tools either lose the run when a step crashes, or let AI agents act without limits. Teams need workflows that survive restarts, stay auditable, and keep a human in the loop for risky steps.",
       approach: [
