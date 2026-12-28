@@ -8,6 +8,17 @@ export const experience = defineContent(
     entries: [
       {
         kind: "work",
+        org: "Navo Innovation Partners LLP",
+        title: "Software Developer, Engineering",
+        start: "Sep 2026",
+        end: "Nov 2026",
+        location: "Bengaluru",
+        bullets: [
+          "Worked on an early-stage product platform in the research and design phase, exploring requirements and technical approaches ahead of build.",
+        ],
+      },
+      {
+        kind: "work",
         org: "Zimplistic India Pvt Ltd",
         title: "Software Developer",
         start: "Jan 2025",
