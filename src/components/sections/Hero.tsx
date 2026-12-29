@@ -35,7 +35,7 @@ export function Hero() {
       />
       <HeroSpotlight />
 
-      <div className="container-page pt-16 pb-20 md:pt-24 lg:pt-32 lg:pb-28">
+      <div className="container-page pt-[clamp(2rem,7.5svh,8rem)] pb-[clamp(2.5rem,7svh,7rem)]">
         <p
           className="hero-in inline-flex items-center gap-2.5 rounded-full border border-border bg-surface px-3.5 py-1.5 text-sm text-text"
           style={at(T.pill)}
@@ -46,7 +46,7 @@ export function Hero() {
 
         <h1
           id="hero-name"
-          className="mt-8 text-[clamp(3rem,9vw,8rem)] font-semibold leading-[0.95] tracking-[-0.04em] text-balance"
+          className="mt-[clamp(1.25rem,3svh,2rem)] text-[clamp(3rem,min(9vw,11.5svh),8rem)] font-semibold leading-[0.95] tracking-[-0.04em] text-balance"
         >
           {words.map((word, i) => (
             <span key={`${word}-${i}`}>
@@ -59,13 +59,16 @@ export function Hero() {
         </h1>
 
         <p
-          className="hero-in mt-6 text-[clamp(1.25rem,2.6vw,1.75rem)] leading-snug tracking-tight text-text"
+          className="hero-in mt-[clamp(1rem,2.4svh,1.5rem)] text-[clamp(1.25rem,2.6vw,1.75rem)] leading-snug tracking-tight text-text"
           style={at(T.role)}
         >
           {profile.role}
         </p>
 
-        <div className="hero-in mt-4 font-mono text-sm text-muted md:text-base" style={at(T.rotator)}>
+        <div
+          className="hero-in mt-[clamp(0.75rem,1.8svh,1rem)] font-mono text-sm text-muted md:text-base"
+          style={at(T.rotator)}
+        >
           <RoleRotator roles={profile.roles} delay={T.rotator} />
           <ul className="roles-static flex flex-wrap gap-x-3 gap-y-1">
             {profile.roles.map((role, i) => (
@@ -82,13 +85,13 @@ export function Hero() {
         </div>
 
         <p
-          className="hero-in mt-8 max-w-[52ch] text-muted text-pretty md:text-[1.1875rem]"
+          className="hero-in mt-[clamp(1.25rem,2.6svh,2rem)] max-w-[52ch] text-muted text-pretty md:text-[1.1875rem]"
           style={at(T.pitch)}
         >
           {profile.pitch}
         </p>
 
-        <div className="mt-10 flex flex-wrap items-center gap-3">
+        <div className="mt-[clamp(1.5rem,3.2svh,2.5rem)] flex flex-wrap items-center gap-3">
           <span className="hero-in inline-block" style={at(T.ctas)}>
             <MagneticButton href="#projects">
               {ui.viewWork}
@@ -108,7 +111,7 @@ export function Hero() {
           </span>
         </div>
 
-        <div className="mt-10 flex items-end justify-between gap-6">
+        <div className="mt-[clamp(1.5rem,3.2svh,2.5rem)] flex items-end justify-between gap-6">
           <div className="hero-in" style={at(T.socials)}>
             <SocialLinks socials={profile.socials} label={ui.socialsLabel} />
           </div>
